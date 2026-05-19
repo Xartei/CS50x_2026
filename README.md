@@ -32,4 +32,4 @@
 	  - *Additional Practice*
   		- [Half](https://cs50.harvard.edu/x/2026/problems/1/half/) || [Solution](https://github.com/Xartei/CS50x/tree/main/Week%201/Additional%20Practice/Half)
   	 	- [Prime](https://cs50.harvard.edu/x/2026/problems/1/prime/)  ||  [Solution](https://github.com/Xartei/CS50x/tree/main/Week%201/Additional%20Practice/Prime)
-  	 	- [Debug](https://cs50.harvard.edu/x/2026/problems/1/debug/)  ||  [Solution](https://github.com/Xartei/CS50x/tree/main/Week%201/Additional%20Practice/Debug)
+  	 	- [Debug](https://cs50.harvard.edu/x/2026/problems/1/debug/)  ||  [Solution](https://github.com/Xartei/CS50x/tree/main/Week%201/Additional%20Practice/Debug).
